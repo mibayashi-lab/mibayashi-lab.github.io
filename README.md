@@ -21,4 +21,4 @@ npm run build
 
 ## Google Analytics 4
 
-GA4の測定IDをGitHubリポジトリの Actions variables に `PUBLIC_GA_MEASUREMENT_ID` として登録すると、全ページで計測します。測定IDが未設定の場合、計測コードは出力されません。ローカルで計測を確認する場合は、同名の環境変数を設定してからビルドしてください。
+GA4の測定IDはGitHub Actionsのデプロイ設定に `PUBLIC_GA_MEASUREMENT_ID` として登録し、全ページで計測します。ローカルで計測を確認する場合は、同名の環境変数を設定してからビルドしてください。
