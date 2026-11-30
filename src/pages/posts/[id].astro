@@ -1,6 +1,7 @@
 ---
 import { getCollection, render, type CollectionEntry } from 'astro:content';
 import { siteData } from '../../data/site';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
 
 export async function getStaticPaths() {
   const posts = await getCollection('posts', ({ data }) => !data.draft);
@@ -19,6 +20,7 @@ const postDate = post.data.date.toISOString().slice(0, 10);
 <!doctype html>
 <html lang="ja">
   <head>
+    <GoogleAnalytics />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
     <meta name="description" content={post.data.summary ?? post.data.title} />

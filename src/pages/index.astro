@@ -1,6 +1,7 @@
 ---
 import { siteData } from '../data/site';
 import { getCollection } from 'astro:content';
+import GoogleAnalytics from '../components/GoogleAnalytics.astro';
 
 const currentYear = new Date().getFullYear();
 const latestPosts = (await getCollection('posts', ({ data }) => !data.draft))
@@ -16,6 +17,7 @@ const memberGroups = [
 <!doctype html>
 <html lang="ja">
   <head>
+    <GoogleAnalytics />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
     <meta name="description" content={`${siteData.affiliation} ${siteData.name}。自然言語処理・情報検索・創造的テキスト生成を研究しています。`} />

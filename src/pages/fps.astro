@@ -1,10 +1,12 @@
 ---
 import { siteData } from '../data/site';
+import GoogleAnalytics from '../components/GoogleAnalytics.astro';
 ---
 
 <!doctype html>
 <html lang="ja">
   <head>
+    <GoogleAnalytics />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
     <meta name="description" content={`${siteData.name}の学生募集・進学希望者向け情報`} />

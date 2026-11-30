@@ -1,6 +1,7 @@
 ---
 import { publications, publicationGroups } from '../data/publications';
 import { siteData } from '../data/site';
+import GoogleAnalytics from '../components/GoogleAnalytics.astro';
 
 const groupedPublications = publicationGroups.map((group) => ({
   ...group,
@@ -12,6 +13,7 @@ const groupedPublications = publicationGroups.map((group) => ({
 <!doctype html>
 <html lang="ja">
   <head>
+    <GoogleAnalytics />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
     <meta name="description" content={`${siteData.name}の研究成果・論文一覧`} />
