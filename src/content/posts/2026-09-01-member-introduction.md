@@ -27,4 +27,4 @@ draft: false
 今後ともよろしくお願いします！
 
 
-![Unrailed 2をやるメンバー](/images/posts/2026-09-01-member-introduction.jpg)
+![メンバー紹介写真](/images/posts/2026-09-01-member-introduction.jpg)
