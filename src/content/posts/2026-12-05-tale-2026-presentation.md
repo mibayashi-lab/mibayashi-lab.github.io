@@ -14,14 +14,19 @@ draft: false
 発表では、研究の背景やシステムの仕組みに加え、実施した評価実験の結果について紹介しました。<br>
 
 ![発表してる時の写真](/images/posts/2026-12-05-TALE2026-IMG_1728.jpg)
-![TALEのロゴで撮ってる写真](/images/posts/2026-12-05-TALE2026-IMG_1718.jpg)
-![なんか晩ごはんパーティの写真](/images/posts/2026-12-05-TALE2026-IMG_6823.jpg)
+<div style="display: flex; gap: 8px;">
+  <img src="/images/posts/2026-12-05-TALE2026-IMG_1718.jpg" alt="TALEのロゴで撮ってる写真" style="width: 50%; height: auto; object-fit: cover;">
+  <img src="/images/posts/2026-12-05-TALE2026-IMG_6823.jpg" alt="なんか晩ごはんパーティの写真" style="width: 50%; height: auto; object-fit: cover;">
+</div>
+
 
 会場はパタヤの Grande Centre Point Pattaya で、学会期間中には教育支援AIや生成AIを活用した学習支援、Learning Analyticsなど、さまざまな研究発表を聞くことができました。<br>
 また、空き時間にはパタヤ市内を散策するなど、タイでの滞在も楽しむことができました。
+<div style="display: flex; gap: 8px;">
+  <img src="/images/posts/2026-12-05-TALE2026-IMG_1639.jpg" alt="ビーチの写真" style="width: 50%; height: auto; object-fit: cover;">
+  <img src="/images/posts/2026-12-05-TALE2026-IMG_1644.jpg" alt="セントラルパタヤの写真" style="width: 50%; height: auto; object-fit: cover;">
+</div>
 
-![ビーチの写真](/images/posts/2026-12-05-TALE2026-IMG_1639.jpg)
-![セントラルパタヤの写真](/images/posts/2026-12-05-TALE2026-IMG_1644.jpg)
 
 書誌情報は以下です。<br>
 [Supporting Perspective Acquisition and Opinion Formation on Societal Issues through AI-generated Japanese Rap Battle Debate](https://arxiv.org/abs/2610.01179)<br>
