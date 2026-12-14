@@ -3,7 +3,7 @@ title: 三林がTALE 2026（タイ・パタヤ）で口頭発表をしました
 date: 2026-12-05
 category: NEWS
 summary: TALE 2026（タイ・パタヤ）で口頭発表を行いました。
-draft: true
+draft: false
 ---
 
 三林です。
